@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>helena lara</title>
+<meta name="claude:search" content="Portfolio de arquitectura de Helena Lara, estudiante de la ETSAM. Portada con el nombre, galería de proyectos, CV en línea del tiempo y contacto. Blanco y negro, con cruces de lámina en las esquinas. En español, inglés, francés, italiano, alemán y eslovaco.">
+<meta name="description" content="Portfolio de Helena Lara, estudiante de arquitectura en la ETSAM, Madrid.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2v20M2 12h20' stroke='black' stroke-width='4'/></svg>">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<!-- MARCO: cruces, nombre, menú -->
+<header class="barra arriba"></header>
+<a id="nombre" class="pitarch" href="#inicio"></a>
+<span id="lema"></span>
+<div class="barra abajo"></div>
+<div id="lineas" aria-hidden="true"></div>
+
+<svg class="cruz c2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22M1 12h22"/></svg>
+
+<nav id="menu"><a href="#contacto" data-t="contacto"></a><a href="#cv" data-t="cv"></a><a href="#portfolio" data-t="portfolio"></a></nav>
+<button class="abrir esquina c1" aria-expanded="false" aria-controls="menu"><svg class="cruz" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22M1 12h22"/></svg></button>
+<button class="abrir esquina c3" aria-expanded="false" aria-controls="menu"><svg class="cruz" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22M1 12h22"/></svg></button>
+<button id="bajar" class="esquina c4"><svg class="cruz" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22"/><path class="izq" d="M12 12H1"/><path class="der" d="M12 12h11"/></svg></button>
+<div id="idioma"><button data-l="es">es</button><button data-l="en">en</button><button data-l="fr">fr</button><button data-l="it">it</button><button data-l="de">de</button><button data-l="sk">sk</button></div>
+
+<!-- CONTENIDO: se rellena solo desde la carpeta datos/ -->
+<main>
+  <div id="v-casa">
+    <section id="portada"><p id="bajo"></p></section>
+    <section id="galeria"><div id="filtros" class="filtros"></div><div id="tarjetas"></div></section>
+  </div>
+  <article id="v-proyecto" hidden></article>
+  <section id="v-cv" hidden></section>
+  <section id="v-contacto" hidden></section>
+</main>
+<dialog id="visor"><button id="cerrar">×</button><div><img alt=""></div></dialog>
+<div id="aviso" hidden></div>
+
+<script src="web.js"></script>
+<script src="datos/ajustes.js"></script>
+<script src="datos/proyectos.js"></script>
+<script src="datos/cv.js"></script>
+<script>arrancar()</script>
+</body>
+</html>
