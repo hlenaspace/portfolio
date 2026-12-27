@@ -275,6 +275,62 @@ Ein kostenloses Wochenprogramm hält sie lebendig: Cyanotypie und Tauschmarkt am
 })
 
 proyecto({
+  carpeta: "kubieke-huiz",
+  titulo: "kubieke huiz",
+  subtitulo: "cartas sobre el cielo: vivienda social junto al agua",
+  subtitulo_en: "letters about the sky: social housing by the water",
+  subtitulo_fr: "lettres sur le ciel : logement social au bord de l'eau",
+  subtitulo_it: "lettere sul cielo: edilizia sociale vicino all'acqua",
+  subtitulo_de: "Briefe über den Himmel: sozialer Wohnungsbau am Wasser",
+  subtitulo_sk: "listy o oblohe: sociálne bývanie pri vode",
+  año: "2025",
+  tipo: "proyectos",
+  datos: "Proyectos 4 | Ud. Burgos | ETSAM, otoño 2025",
+  datos_en: "Design Studio 4 | Unit: Burgos | ETSAM, autumn 2025",
+  datos_fr: "Projet 4 | Unité : Burgos | ETSAM, automne 2025",
+  datos_it: "Progettazione 4 | Unità: Burgos | ETSAM, autunno 2025",
+  datos_de: "Entwurf 4 | Einheit: Burgos | ETSAM, Herbst 2025",
+  datos_sk: "Ateliér 4 | Jednotka: Burgos | ETSAM, jeseň 2025",
+  imagenes: 9,
+  pies: ["Axonometría general y formación del volumen", "Planta tipo y planta de acceso", "Alzado y plano de situación", "Alzados y maqueta de concepto", "Sección en perspectiva", "Distribución de viviendas tipo", "Vivienda mínima, sección y planta", "Vivienda mínima, axonometría", "Maqueta"],
+  pies_en: ["General axonometric and shaping of the volume", "Typical floor and access floor", "Elevation and site plan", "Elevations and concept model", "Perspective section", "Layout of the dwelling types", "Minimum dwelling, section and plan", "Minimum dwelling, axonometric", "Model"],
+  pies_fr: ["Axonométrie générale et formation du volume", "Étage courant et niveau d'accès", "Élévation et plan de situation", "Élévations et maquette de concept", "Coupe perspective", "Distribution des logements types", "Logement minimum, coupe et plan", "Logement minimum, axonométrie", "Maquette"],
+  pies_it: ["Assonometria generale e formazione del volume", "Piano tipo e piano di accesso", "Prospetto e planimetria", "Prospetti e plastico di concetto", "Sezione prospettica", "Distribuzione degli alloggi tipo", "Alloggio minimo, sezione e pianta", "Alloggio minimo, assonometria", "Plastico"],
+  pies_de: ["Gesamtaxonometrie und Entstehung des Volumens", "Regelgeschoss und Eingangsgeschoss", "Ansicht und Lageplan", "Ansichten und Konzeptmodell", "Perspektivschnitt", "Aufteilung der Wohnungstypen", "Kleinstwohnung, Schnitt und Grundriss", "Kleinstwohnung, Axonometrie", "Modell"],
+  pies_sk: ["Celková axonometria a vznik objemu", "Typické a vstupné podlažie", "Pohľad a situácia", "Pohľady a koncepčný model", "Perspektívny rez", "Dispozícia typových bytov", "Minimálny byt, rez a pôdorys", "Minimálny byt, axonometria", "Model"],
+  texto: `Un bloque de viviendas junto al agua que empieza siendo un volumen entero y se va vaciando. Primero se le quitan un patio interior y una plaza para la ciudad. Después, el sol recorta las cubiertas y aparecen las terrazas escalonadas.
+
+En planta baja el edificio se abre: comercio a un lado del patio y espacio público al otro. En los extremos se concentran los usos comunes.
+
+Las viviendas son de 50, 100 y 150 m². Se entra desde una pasarela, unos peldaños por encima, para ganar privacidad. Baño y cocina forman un núcleo húmedo y, a su alrededor, los paneles móviles cambian la zona de día y la de noche. Un jardín de invierno cierra la fachada.`,
+  texto_en: `A housing block by the water that starts as a solid volume and is gradually hollowed out. First an inner courtyard and a square for the city are taken away. Then the sun cuts the roofs and the stepped terraces appear.
+
+On the ground floor the building opens up: shops on one side of the courtyard and public space on the other. The shared uses are gathered at both ends.
+
+The dwellings measure 50, 100 and 150 m². They are entered from a walkway, a few steps up, to gain privacy. Bathroom and kitchen form a wet core and, around it, movable panels change the day and night areas. A winter garden closes the façade.`,
+  texto_fr: `Un immeuble de logements au bord de l'eau qui commence comme un volume plein et se vide peu à peu. On lui retire d'abord une cour intérieure et une place pour la ville. Ensuite, le soleil découpe les toitures et les terrasses en gradins apparaissent.
+
+Au rez-de-chaussée, le bâtiment s'ouvre : commerces d'un côté de la cour, espace public de l'autre. Les usages communs se concentrent aux deux extrémités.
+
+Les logements font 50, 100 et 150 m². On y entre depuis une coursive, quelques marches plus haut, pour gagner en intimité. Salle de bains et cuisine forment un noyau humide et, autour, des panneaux mobiles modifient les zones de jour et de nuit. Un jardin d'hiver ferme la façade.`,
+  texto_it: `Un blocco di abitazioni vicino all'acqua che comincia come un volume pieno e poco a poco si svuota. Prima gli si tolgono una corte interna e una piazza per la città. Poi il sole ritaglia le coperture e appaiono le terrazze a gradoni.
+
+Al piano terra l'edificio si apre: negozi da un lato della corte e spazio pubblico dall'altro. Alle estremità si concentrano gli usi comuni.
+
+Gli alloggi sono di 50, 100 e 150 m². Si entra da un ballatoio, qualche gradino più in alto, per guadagnare intimità. Bagno e cucina formano un nucleo umido e, intorno, i pannelli mobili cambiano la zona giorno e la zona notte. Un giardino d'inverno chiude la facciata.`,
+  texto_de: `Ein Wohnblock am Wasser, der als volles Volumen beginnt und nach und nach ausgehöhlt wird. Zuerst werden ein Innenhof und ein Platz für die Stadt herausgenommen. Dann schneidet die Sonne die Dächer zu, und es entstehen gestufte Terrassen.
+
+Im Erdgeschoss öffnet sich das Gebäude: Läden auf der einen Seite des Hofs, öffentlicher Raum auf der anderen. An den Enden liegen die gemeinschaftlichen Nutzungen.
+
+Die Wohnungen haben 50, 100 und 150 m². Man betritt sie über einen Laubengang, einige Stufen höher, was mehr Privatsphäre schafft. Bad und Küche bilden einen Nasskern, um den herum bewegliche Paneele Tag- und Nachtbereich verändern. Ein Wintergarten schließt die Fassade ab.`,
+  texto_sk: `Bytový dom pri vode, ktorý začína ako plný objem a postupne sa vyprázdňuje. Najprv sa z neho odoberie vnútorný dvor a námestie pre mesto. Potom slnko vyreže strechy a vzniknú stupňovité terasy.
+
+Na prízemí sa budova otvára: obchody na jednej strane dvora a verejný priestor na druhej. Na koncoch sa sústreďujú spoločné funkcie.
+
+Byty majú 50, 100 a 150 m². Vstupuje sa do nich z pavlače, o pár schodov vyššie, čo dáva viac súkromia. Kúpeľňa a kuchyňa tvoria mokré jadro a okolo neho posuvné panely menia dennú a nočnú zónu. Fasádu uzatvára zimná záhrada.`
+})
+
+proyecto({
   carpeta: "muro-ocupado",
   titulo: "muro ocupado",
   subtitulo: "solidez dispuesta en el Albaicín, Granada",
